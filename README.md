@@ -14,3 +14,4 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=o1oo1o1o-u&icon=0&color=0)](https://visitcount.itsvg.in)
+[[https://claudebuddy.net/badge/v1.svg?s=w26&sp=cuppa&r=l&h=0&sh=0&st=85-100-61-65-53&m=h&t=dark]](https://claudebuddy.net/26-species)
